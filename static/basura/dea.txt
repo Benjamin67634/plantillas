@@ -48,3 +48,5 @@ from index.html
 </html>
 
 from dea.html
+
+{{urlfor filename img algo.png}}
